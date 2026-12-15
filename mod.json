@@ -1,0 +1,52 @@
+{
+	"geode": "v6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "quatv.cursor-skins",
+	"name": "Cursor Skins",
+	"version": "v1.0.0",
+	"developer": "quatv",
+	"description": "Pixel cursor skins (green, yellow, blue) with adjustable size",
+	"resources": {
+		"sprites": [
+			"resources/*.png"
+		]
+	},
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enable custom cursor",
+			"description": "Replace the system cursor with a pixel skin.",
+			"default": true
+		},
+		"skin": {
+			"type": "string",
+			"name": "Skin",
+			"description": "Cursor color.",
+			"default": "Green",
+			"one-of": ["Green", "Yellow", "Blue"]
+		},
+		"size": {
+			"type": "float",
+			"name": "Size",
+			"description": "Cursor size multiplier.",
+			"default": 1.0,
+			"min": 0.25,
+			"max": 4.0,
+			"control": {
+				"slider": true,
+				"slider-step": 0.05,
+				"input": true,
+				"arrows": true,
+				"arrow-step": 0.1
+			}
+		},
+		"show-in-gameplay": {
+			"type": "bool",
+			"name": "Show while playing",
+			"description": "Show the cursor during a level (it is always shown in the pause menu and the editor).",
+			"default": false
+		}
+	}
+}
